@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kanban ploča</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="kanban-container">
+
+        <header class="kanban-header">
+            <span class="oznaka">STUDENT FUN ZONE</span>
+            <h1>Kanban Board</h1>
+            <p>Organizujte svoje zadatke, pratite napredak i ostvarite svoje ciljeve!</p>
+        </header>
+
+        <div class="buttons">
+            <button id="addTaskBtn">+ Dodaj zadatak</button>
+            <button id="saveBoardBtn">Snimi kao PNG</button>
+            <button id="pdfBoardBtn">Snimi kao PDF</button>
+            <button id="emailBoardBtn">Pošalji mailom</button>
+            <button id="clearBoardBtn">Očisti ploču</button>
+        </div>
+
+        <!-- PROZOR ZA DODAVANJE ZADATKA -->
+
+        <div id="taskModal" class="modal">
+            <div class="modal-content">
+                <h3>Dodaj zadatak</h3>
+
+                <input type="text" id="taskInput"
+                    placeholder="Unesite naziv zadatka...">
+
+                <div class="modal-buttons">
+                    <button id="modalAdd">Dodaj</button>
+                    <button id="modalCancel">Poništi</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROZOR ZA ČIŠĆENJE PLOČE -->
+
+        <div id="clearModal" class="modal">
+            <div class="modal-content">
+                <h3>Očistiti cijelu ploču?</h3>
+                <p>Ova radnja ne može se poništiti!</p>
+
+                <div class="modal-buttons">
+                    <button id="clearYes">Očisti</button>
+                    <button id="clearNo">Poništi</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROZOR ZA SLANJE E-MAILA -->
+
+        <div id="emailModal" class="modal">
+            <div class="modal-content">
+                <h3>Pošalji Kanban ploču mailom</h3>
+
+                <p>Unesite e-mail adresu primaoca.</p>
+
+                <input type="email" id="emailInput"
+                    placeholder="ime@email.com">
+
+                <div class="modal-buttons">
+                    <button id="sendEmailBtn">Pošalji</button>
+                    <button id="cancelEmailBtn">Poništi</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- KANBAN PLOČA -->
+
+        <div class="board" id="kanbanBoard">
+
+            <div class="column" data-status="todo">
+                <h2>To Do</h2>
+                <p class="opis-kolone">Zadaci koje treba uraditi</p>
+                <div class="taskList"></div>
+            </div>
+
+            <div class="column" data-status="progress">
+                <h2>In Progress</h2>
+                <p class="opis-kolone">Zadaci koji su u toku</p>
+                <div class="taskList"></div>
+            </div>
+
+            <div class="column" data-status="done">
+                <h2>Done</h2>
+                <p class="opis-kolone">Završeni zadaci</p>
+                <div class="taskList"></div>
+            </div>
+
+        </div>
+
+        <footer>
+            Web programiranje 2025 © Internacionalna poslovno-informaciona akademija Tuzla
+        </footer>
+
+    </div>
+
+    <!-- BIBLIOTEKE ZA PNG I PDF -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>

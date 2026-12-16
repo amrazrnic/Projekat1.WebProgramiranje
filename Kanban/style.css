@@ -1,0 +1,269 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background-color: #EEF4FA;
+    color: #344054;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.kanban-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(36, 59, 83, 0.10);
+}
+
+/* ZAGLAVLJE */
+
+.kanban-header {
+    padding: 10px 15px 25px;
+    text-align: center;
+}
+
+.oznaka {
+    display: inline-block;
+    padding: 7px 15px;
+    background-color: #E1ECF7;
+    color: #4A78A8;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.kanban-header h1 {
+    margin: 15px 0 10px;
+    color: #243B53;
+    font-size: 38px;
+}
+
+.kanban-header p {
+    color: #71849A;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* DUGMAD */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0 30px;
+    padding: 18px;
+    background-color: #F1F6FB;
+    border: 1px solid #DCE7F1;
+    border-radius: 12px;
+}
+
+button {
+    padding: 12px 18px;
+    background-color: #4A78A8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #315E8A;
+    transform: translateY(-2px);
+}
+
+#emailBoardBtn {
+    background-color: #243B53;
+}
+
+#emailBoardBtn:hover {
+    background-color: #365775;
+}
+
+#clearBoardBtn {
+    background-color: #D97770;
+}
+
+#clearBoardBtn:hover {
+    background-color: #BD5E57;
+}
+
+/* KANBAN PLOČA */
+
+.board {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.column {
+    flex: 1;
+    min-width: 0;
+    min-height: 350px;
+    padding: 18px;
+    background-color: #F4F7FB;
+    border: 1px solid #DFE8F1;
+    border-radius: 13px;
+    box-shadow: 0 3px 10px rgba(36, 59, 83, 0.06);
+}
+
+.column:nth-child(1) {
+    border-top: 5px solid #79A8D8;
+}
+
+.column:nth-child(2) {
+    border-top: 5px solid #4A78A8;
+}
+
+.column:nth-child(3) {
+    border-top: 5px solid #4C9A91;
+}
+
+.column h2 {
+    margin: 5px 0 8px;
+    color: #243B53;
+    font-size: 21px;
+    text-align: center;
+}
+
+.opis-kolone {
+    margin: 0 0 18px;
+    color: #8292A5;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* ZADACI */
+
+.taskList {
+    min-height: 220px;
+}
+
+.task {
+    margin: 10px 0;
+    padding: 14px;
+    background-color: #DCEBFA;
+    border: 1px solid #C6D9EC;
+    border-left: 4px solid #4A78A8;
+    border-radius: 9px;
+    color: #31516F;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+    cursor: grab;
+    user-select: none;
+    overflow-wrap: anywhere;
+    transition: 0.2s;
+}
+
+.task:hover {
+    background-color: #CFE2F5;
+    box-shadow: 0 3px 8px rgba(36, 59, 83, 0.10);
+}
+
+.task:active {
+    cursor: grabbing;
+}
+
+.dragging {
+    opacity: 0.5;
+    transform: scale(1.03);
+}
+
+/* MODALNI PROZORI */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    background-color: rgba(36, 59, 83, 0.55);
+    overflow: auto;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 420px;
+    margin: 12% auto;
+    padding: 28px;
+    background-color: white;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content h3 {
+    margin-top: 0;
+    color: #243B53;
+    font-size: 21px;
+}
+
+.modal-content p {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.modal-content input {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border: 1px solid #CAD7E5;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.modal-content input:focus {
+    border-color: #4A78A8;
+    box-shadow: 0 0 0 3px rgba(74, 120, 168, 0.12);
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.modal-buttons button {
+    min-width: 95px;
+}
+
+.modal-buttons button:last-child {
+    background-color: #E8EEF5;
+    color: #344054;
+}
+
+.modal-buttons button:last-child:hover {
+    background-color: #D5E0EB;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid #E2EAF2;
+    color: #8292A5;
+    font-size: 13px;
+    text-align: center;
+}
