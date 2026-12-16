@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Interaktivni Akvarijum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <span class="page-label">STUDENT FUN ZONE</span>
+        <h1>🐠 Moj tropski akvarijum</h1>
+        <p>Kreiraj svoj podvodni svijet, dodaj ribice i istraži morski život!</p>
+    </header>
+
+
+    <section class="main-toolbar">
+
+        <div class="toolbar-group">
+            <label for="waterSelect">Boja vode:</label>
+
+            <select id="waterSelect">
+                <option value="pozadina1.jpg">Plava</option>
+                <option value="pozadina2.jpg">Tirkizna</option>
+                <option value="pozadina3.jpg">Zelena</option>
+                <option value="pozadina4.jpg">Ljubičasta</option>
+            </select>
+        </div>
+
+        <div class="toolbar-group">
+            <button id="dayModeBtn" class="mode-btn active">
+                ☀️ Dan
+            </button>
+
+            <button id="nightModeBtn" class="mode-btn">
+                🌙 Noć
+            </button>
+        </div>
+
+        <div class="toolbar-group">
+            <button id="feedBtn" class="feed-btn">
+                🐟 Nahrani ribice
+            </button>
+
+            <button id="lightBtn">
+                💡 Upali / ugasi svjetlo
+            </button>
+        </div>
+
+    </section>
+
+
+    <main class="aquarium-layout">
+
+
+        <section class="aquarium-section">
+
+            <div class="aquarium-header">
+                <h2>🌊 Podvodni svijet</h2>
+                <p>Dodaj ribice i dekoracije i napravi svoj akvarijum.</p>
+            </div>
+
+
+            <div id="aquarium">
+
+                <div class="habitat-zone surface-zone"
+                     data-zone="surface">
+
+                    <span class="zone-label">POVRŠINA</span>
+
+                </div>
+
+
+                <!-- srednja zona -->
+
+                <div class="habitat-zone middle-zone"
+                     data-zone="middle">
+
+                    <span class="zone-label">SREDINA</span>
+
+                </div>
+
+
+                <!-- dno -->
+
+                <div class="habitat-zone bottom-zone"
+                     data-zone="bottom">
+
+                    <span class="zone-label">DNO</span>
+
+                </div>
+
+
+                <!-- mjehurici -->
+
+                <div id="bubbleContainer"></div>
+
+
+            </div>
+
+
+            <div class="aquarium-stats">
+
+                <div class="stat-item">
+                    <span>🐠 Ribice:</span>
+                    <strong id="fishCount">0</strong>
+                </div>
+
+                <div class="stat-item">
+                    <span>🌿 Biljke i dekoracije:</span>
+                    <strong id="decorationCount">0</strong>
+                </div>
+
+                <div class="stat-item">
+                    <span>🍽️ Broj hranjenja:</span>
+                    <strong id="feedingCount">0</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <aside class="control-panel">
+
+
+            <!-- IZBOR RIBICA -->
+
+            <section class="panel-card">
+
+                <h2>🐠 Odaberi ribicu</h2>
+
+                <p class="panel-description">
+                    Klikni na ribicu kako bi je dodala u akvarijum.
+                </p>
+
+                <div class="fish-gallery">
+
+                    <button class="fish-option"
+                            data-fish="riba1.png"
+                            data-name="Riba klaun"
+                            data-zone="middle">
+
+                        <img src="riba1.png" alt="Riba klaun">
+                        <span>Riba klaun</span>
+
+                    </button>
+
+
+                    <button class="fish-option"
+                            data-fish="riba2.png"
+                            data-name="Plavi tang"
+                            data-zone="middle">
+
+                        <img src="riba2.png" alt="Plavi tang">
+                        <span>Plavi tang</span>
+
+                    </button>
+
+
+                    <button class="fish-option"
+                            data-fish="riba3.png"
+                            data-name="Žuti tang"
+                            data-zone="middle">
+
+                        <img src="riba3.png" alt="Žuti tang">
+                        <span>Žuti tang</span>
+
+                    </button>
+
+
+                    <button class="fish-option"
+                            data-fish="riba4.png"
+                            data-name="Leptir-riba"
+                            data-zone="middle">
+
+                        <img src="riba4.png" alt="Leptir-riba">
+                        <span>Leptir-riba</span>
+
+                    </button>
+
+
+                    <button class="fish-option"
+                            data-fish="riba5.png"
+                            data-name="Jastreb-riba"
+                            data-zone="middle">
+
+                        <img src="riba5.png" alt="Jastreb-riba">
+                        <span>Jastreb-riba</span>
+
+                    </button>
+
+
+                    <button class="fish-option"
+                            data-fish="riba6.png"
+                            data-name="Iglica"
+                            data-zone="surface">
+
+                        <img src="riba6.png" alt="Iglica">
+                        <span>Iglica</span>
+
+                    </button>
+
+
+                    <button class="fish-option"
+                            data-fish="riba7.png"
+                            data-name="Gobi"
+                            data-zone="bottom">
+
+                        <img src="riba7.png" alt="Gobi">
+                        <span>Gobi</span>
+
+                    </button>
+
+
+                    <button class="fish-option"
+                            data-fish="riba8.png"
+                            data-name="Blenny"
+                            data-zone="bottom">
+
+                        <img src="riba8.png" alt="Blenny">
+                        <span>Blenny</span>
+
+                    </button>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- biljke -->
+
+            <section class="panel-card">
+
+                <h2>🌿 Morske biljke</h2>
+
+                <div class="decoration-gallery">
+
+                    <button class="decoration-option"
+                            data-image="biljka1.png"
+                            data-name="Morska trava">
+
+                        <img src="biljka1.png" alt="Morska trava">
+                        <span>Morska trava</span>
+
+                    </button>
+
+
+                    <button class="decoration-option"
+                            data-image="biljka2.png"
+                            data-name="Crvena alga">
+
+                        <img src="biljka2.png" alt="Crvena alga">
+                        <span>Crvena alga</span>
+
+                    </button>
+
+
+                    <button class="decoration-option"
+                            data-image="biljka3.png"
+                            data-name="Zelena biljka">
+
+                        <img src="biljka3.png" alt="Zelena biljka">
+                        <span>Zelena biljka</span>
+
+                    </button>
+
+
+                    <button class="decoration-option"
+                            data-image="biljka4.png"
+                            data-name="Ljubičasta alga">
+
+                        <img src="biljka4.png" alt="Ljubičasta alga">
+                        <span>Ljubičasta alga</span>
+
+                    </button>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- dekoracije -->
+
+            <section class="panel-card">
+
+                <h2>🪸 Dekoracije</h2>
+
+                <div class="decoration-gallery">
+
+                    <button class="decoration-option"
+                            data-image="dekor1.png"
+                            data-name="Kamen i pećina">
+
+                        <img src="dekor1.png" alt="Kamen i pećina">
+                        <span>Kamen i pećina</span>
+
+                    </button>
+
+
+                    <button class="decoration-option"
+                            data-image="dekor2.png"
+                            data-name="Škrinja">
+
+                        <img src="dekor2.png" alt="Škrinja">
+                        <span>Škrinja</span>
+
+                    </button>
+
+
+                    <button class="decoration-option"
+                            data-image="dekor3.png"
+                            data-name="Koralj">
+
+                        <img src="dekor3.png" alt="Koralj">
+                        <span>Koralj</span>
+
+                    </button>
+
+
+                    <button class="decoration-option"
+                            data-image="dekor4.png"
+                            data-name="Školjka">
+
+                        <img src="dekor4.png" alt="Školjka">
+                        <span>Školjka</span>
+
+                    </button>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- inf. o ribama -->
+
+            <section class="panel-card fish-info-card">
+
+                <h2>ℹ️ Informacije o ribici</h2>
+
+                <div id="fishInfo">
+
+                    <p>
+                        Klikni na ribicu u akvarijumu kako bi saznala
+                        više informacija o njoj.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- upravljanje akvarijumom -->
+
+            <section class="panel-card management-card">
+
+                <h2>⚙️ Upravljanje akvarijumom</h2>
+
+                <button id="saveBtn">
+                    💾 Sačuvaj akvarijum
+                </button>
+
+                <button id="clearBtn">
+                    🗑️ Očisti akvarijum
+                </button>
+
+            </section>
+
+        </aside>
+
+    </main>
+
+
+
+    <section class="export-toolbar">
+
+        <button id="pngBtn">
+            📷 Snimi kao PNG
+        </button>
+
+        <button id="pdfBtn">
+            📄 Snimi kao PDF
+        </button>
+
+        <button id="emailBtn">
+            ✉️ Pošalji mailom
+        </button>
+
+    </section>
+
+
+    <div id="emailModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>Pošalji svoj akvarijum</h2>
+
+            <p>
+                Unesi e-mail adresu na koju želiš poslati svoj akvarijum.
+            </p>
+
+            <input
+                type="email"
+                id="emailInput"
+                placeholder="Unesi e-mail adresu"
+            >
+
+            <div class="modal-buttons">
+
+                <button id="sendEmailBtn">
+                    Pošalji
+                </button>
+
+                <button id="cancelEmailBtn">
+                    Poništi
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>
