@@ -1,0 +1,100 @@
+
+# IPI Akademija – Student Fun Zone
+
+**Web programiranje – Projekat 1**
+
+Web stranica IPI Akademije Tuzla koja, pored osnovnih informacija o Akademiji, sadrži posebnu sekciju **Student Fun Zone** sa šest interaktivnih aktivnosti: Bingo, Kviz, Whiteboard, Vision Board, Kanban i Akvarijum.
+
+Projekat je izrađen korištenjem **HTML-a, CSS-a i JavaScripta**, bez upotrebe programskih frameworka.
+
+## Pokretanje projekta
+
+1. Preuzeti ili klonirati repozitorij.
+2. Otvoriti glavni fajl `index.html` u web pregledniku.
+3. Kroz glavni meni odabrati željenu stranicu ili aktivnost iz sekcije Student Fun Zone.
+
+Za pojedine funkcionalnosti, poput izvoza u PNG i PDF, potrebna je internet konekcija zbog učitavanja vanjskih biblioteka.
+
+## Struktura projekta
+
+- `index.html` – početna stranica IPI Akademije.
+- `ipi.html` – informacije o Akademiji.
+- `tecajevi.html` – ponuda kurseva.
+- `raspored.html` – raspored.
+- `prijava.html` – prijava.
+- `kontakt.html` – kontakt stranica.
+- `StudentFunZone.html` – početna stranica Student Fun Zone.
+- `css/` – CSS datoteke.
+- `js/` – zajedničke JavaScript funkcije.
+- `slike/` – slike, logo i ikone.
+- `Bingo/` – Bingo igra.
+- `Kviz/` – kviz znanja.
+- `Whiteboard/` – digitalna tabla za crtanje.
+- `VisionBoard/` – digitalna tabla za ideje i ciljeve.
+- `Kanban/` – organizacija zadataka.
+- `Akvarijum/` – interaktivni akvarijum.
+
+## Korištene tehnologije
+
+- **HTML5** – struktura web stranica.
+- **CSS3** – izgled i oblikovanje stranica.
+- **JavaScript** – interaktivnost i funkcionalnosti.
+- **LocalStorage** – lokalno čuvanje podataka.
+- **html2canvas** – izvoz sadržaja u PNG format.
+- **jsPDF** – generisanje PDF dokumenata.
+
+## Glavne funkcionalnosti
+
+### Web stranica IPI Akademije
+
+- Zajedničko zaglavlje, navigacijski meni i podnožje.
+- Navigacija između stranica.
+- Padajući podmeni Student Fun Zone.
+
+### Student Fun Zone
+
+**Bingo**
+- Interaktivna Bingo igra.
+
+**Kviz**
+- Rješavanje pitanja i provjera znanja.
+
+**Whiteboard**
+- Digitalna tabla za crtanje i pisanje.
+- Različiti alati, boje i oblici.
+- Poništi i vrati prethodne radnje.
+
+**Vision Board**
+- Dodavanje bilješki, slika, citata i emojija.
+- Organizacija ideja i ciljeva.
+- Čuvanje sadržaja pomoću LocalStorage.
+
+**Kanban**
+- Organizacija zadataka u kolone.
+- Dodavanje, uređivanje i brisanje zadataka.
+- Promjena prioriteta i praćenje rokova.
+- Prevlačenje zadataka između kolona.
+
+**Akvarijum**
+- Dodavanje i pomjeranje riba, biljaka i dekoracija.
+- Animacija plivanja i mjehurića.
+- Hranjenje riba.
+- Promjena izgleda vode i dnevni/noćni režim.
+- Čuvanje i učitavanje akvarijuma.
+
+### Zajedničke funkcionalnosti
+
+- Snimanje sadržaja u PNG format.
+- Izvoz sadržaja u PDF format.
+- Slanje sadržaja putem e-maila pomoću `mailto:` metode.
+
+## Korišteni alati i izvori
+
+- Git i GitHub – praćenje izmjena i čuvanje projekta.
+- HTML, CSS i JavaScript.
+- [html2canvas](https://html2canvas.hertzen.com/)
+- [jsPDF](https://github.com/parallax/jsPDF)
+
+## Zaključak
+
+Projekat objedinjuje web stranicu IPI Akademije i šest interaktivnih aktivnosti u okviru Student Fun Zone. Kroz izradu projekta primijenjena su znanja iz HTML-a, CSS-a i JavaScripta, uz poseban fokus na interaktivnost i praktične funkcionalnosti.
