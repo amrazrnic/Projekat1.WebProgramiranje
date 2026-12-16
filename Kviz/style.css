@@ -1,0 +1,149 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background-color: #f6f1ff;
+    color: #493477;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.kviz-container {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(73, 52, 119, 0.10);
+}
+
+.kviz-header {
+    text-align: center;
+    padding: 10px 15px 25px;
+}
+
+.oznaka {
+    display: inline-block;
+    padding: 7px 15px;
+    background-color: #eee5ff;
+    color: #7556a8;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    margin: 15px 0 10px;
+    color: #493477;
+    font-size: 40px;
+    letter-spacing: 7px;
+}
+
+.kviz-header p {
+    color: #76658f;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.kviz-form {
+    margin-top: 15px;
+}
+
+.pitanje {
+    margin-bottom: 22px;
+    padding: 22px;
+    background-color: #faf8ff;
+    border: 1px solid #e8def7;
+    border-left: 5px solid #9b7bd0;
+    border-radius: 12px;
+}
+
+.pitanje h3 {
+    margin: 0 0 17px;
+    color: #493477;
+    font-size: 17px;
+}
+
+.odgovor {
+    display: block;
+    margin: 9px 0;
+    padding: 11px 14px;
+    background-color: white;
+    border: 1px solid #eee8f7;
+    border-radius: 8px;
+    color: #625477;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.odgovor:hover {
+    background-color: #eee5ff;
+    border-color: #b49bdc;
+}
+
+.odgovor input {
+    margin-right: 9px;
+    accent-color: #7556a8;
+    cursor: pointer;
+}
+
+.dugmad {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 13px 24px;
+    background-color: #62469a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #8b6bbd;
+    transform: translateY(-2px);
+}
+
+button.ponovi {
+    background-color: #e9e1f5;
+    color: #62469a;
+}
+
+button.ponovi:hover {
+    background-color: #d8c9ed;
+}
+
+#result {
+    margin-top: 25px;
+    color: #62469a;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+footer {
+    margin-top: 35px;
+    padding-top: 15px;
+    border-top: 1px solid #eee8f7;
+    text-align: center;
+}
+
+footer p {
+    color: #9586a9;
+    font-size: 13px;
+}
