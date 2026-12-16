@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Bingo Challenge</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    </head>
+    <body>
+    <div class="content" id="contentToConvert">
+
+        <h1>BINGO</h1>
+
+        <p>Pronađi nekoga ko...</p>
+        
+<table>
+    <tr>
+        <td>Putovao u drugu zemlju.</td>
+        <td>Letio je avionom.</td>
+        <td>Ima više od troje braće i sestara.</td>
+        <td>Ima pet ili više kućnih ljubimaca.</td>
+        <td>Voli jesti kiseli kupus.</td>
+    </tr>
+    <tr>
+        <td>Igra košarku.</td>
+        <td>Voli Disney crtane filmove.</td>
+        <td>Voli crtati.</td>
+        <td>Voli HTML.</td>
+        <td>Zna roniti.</td>
+    </tr>
+    <tr>
+        <td>Omiljena boja je žuta.</td>
+        <td>Ne voli plažu.</td>
+        <td><strong>SLOBODAN PROSTOR</strong></td>
+        <td>Dobar je u matematici.</td>
+        <td>Nema kućne ljubimce.</td>
+    </tr>
+    <tr>
+        <td>Ne voli čokoladu.</td>
+        <td>Boji se pauka.</td>
+        <td>Voli peći kolačiće.</td>
+        <td>Svira instrument.</td>
+        <td>Alergičan je na mačke ili pse.</td>
+    </tr>
+    <tr>
+        <td>Slavi rođendan u novembru.</td>
+        <td>Voli jesti sir.</td>
+        <td>Igra online igre.</td>
+        <td>Ne voli pizzu.</td>
+        <td>Voli pjevati.</td>
+    </tr>
+</table>
+
+    <p>Skupi 5 potpisa zaredom - BINGO!</p>
+
+    <p>Svaka osoba može staviti inicijale na vaš papir samo dva puta.</p>
+
+    <button onclick="generatePDF()">Preuzmi kao PDF</button>
+
+
+    </div>
+    <script>
+    function generatePDF() {
+        const element = document.getElementById('contentToConvert');
+
+        const options = {
+            margin: 1,
+            filename: 'Bingo.pdf',
+            image: { type: 'jpeg', quality: 0.98 },
+            html2canvas: { scale: 2 },
+            jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+        };
+
+        html2pdf().set(options).from(element).save();
+    }
+    </script>
+    </body>
+</html>

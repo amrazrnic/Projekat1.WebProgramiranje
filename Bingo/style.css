@@ -1,0 +1,180 @@
+
+/* =========================================
+   BINGO CHALLENGE - CSS
+   ========================================= */
+
+
+/* OSNOVNI IZGLED */
+
+*
+{
+    box-sizing: border-box;
+}
+
+body
+{
+    margin: 0;
+    padding: 25px;
+    background-color: #fffaf0;
+    color: #344054;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    text-align: center;
+}
+
+
+/* GLAVNI SADRZAJ */
+
+.content
+{
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #f0e5c7;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(36, 59, 83, 0.07);
+}
+
+
+/* GLAVNI NASLOV */
+
+h1
+{
+    margin: 5px 0 10px;
+    color: #243b53;
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+
+/* UVODNI TEKST */
+
+p
+{
+    color: #82734b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* BINGO TABELA */
+
+table
+{
+    width: 100%;
+    max-width: 750px;
+    margin: 25px auto;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 7px;
+}
+
+
+/* POJEDINACNA POLJA */
+
+td
+{
+    height: 95px;
+    padding: 8px;
+    background-color: #fff0b8;
+    border: 1px solid #eadb9e;
+    border-radius: 9px;
+    color: #51472e;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    vertical-align: middle;
+    cursor: default;
+    transition: background-color 0.3s, 
+                transform 0.3s, 
+                box-shadow 0.3s;
+}
+
+
+/* EFEKAT PRELASKA MISOM */
+
+td:hover
+{
+    background-color: #f5d95b;
+    transform: scale(1.04);
+    box-shadow: 0 3px 9px rgba(154, 116, 16, 0.18);
+}
+
+
+/* SLOBODNO POLJE */
+
+td strong
+{
+    color: #ffffff;
+    font-size: 14px;
+}
+
+td:has(strong)
+{
+    background-color: #243b53;
+    border-color: #243b53;
+}
+
+td:has(strong):hover
+{
+    background-color: #365775;
+}
+
+
+/* ZAVRSNI TEKST */
+
+.content p
+{
+    margin: 15px 0;
+}
+
+
+/* DUGME ZA PDF */
+
+button
+{
+    margin-top: 15px;
+    padding: 13px 25px;
+    background-color: #243b53;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+
+/* EFEKAT NA DUGMETU */
+
+button:hover
+{
+    background-color: #4c9a91;
+    transform: translateY(-2px);
+}
+
+
+/* PRIKAZ PRILIKOM PDF IZVOZA */
+
+@media print
+{
+    body
+    {
+        background-color: white;
+    }
+
+    .content
+    {
+        box-shadow: none;
+        border: none;
+    }
+
+    button
+    {
+        display: none;
+    }
+}
