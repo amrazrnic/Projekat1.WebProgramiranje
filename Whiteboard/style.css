@@ -1,0 +1,259 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background-color: #edf7f5;
+    color: #344054;
+}
+
+.whiteboard-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(53, 125, 117, 0.10);
+}
+
+.zaglavlje {
+    text-align: center;
+    padding: 10px 15px 25px;
+}
+
+.oznaka {
+    display: inline-block;
+    padding: 7px 15px;
+    background-color: #e2f2ef;
+    color: #357d75;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    margin: 15px 0 10px;
+    color: #243b53;
+    font-size: 34px;
+}
+
+.zaglavlje p {
+    color: #66817d;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding: 18px;
+    background-color: #f1f8f6;
+    border: 1px solid #dcece8;
+    border-radius: 12px;
+}
+
+.alat {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px;
+}
+
+.toolbar label {
+    color: #357d75;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input[type="color"] {
+    width: 42px;
+    height: 35px;
+    padding: 2px;
+    background-color: white;
+    border: 1px solid #cbded9;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    accent-color: #4c9a91;
+    cursor: pointer;
+}
+
+button {
+    padding: 11px 17px;
+    background-color: #4c9a91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: #357d75;
+    transform: translateY(-2px);
+}
+
+#eraserBtn {
+    background-color: #668b87;
+}
+
+#eraserBtn:hover {
+    background-color: #466d68;
+}
+
+#clearBtn {
+    background-color: #d97770;
+}
+
+#clearBtn:hover {
+    background-color: #bd5e57;
+}
+
+#saveBtn {
+    background-color: #357d75;
+}
+
+#pdfBtn {
+    background-color: #357d75;
+}
+
+#emailBtn {
+    background-color: #243b53;
+}
+
+#emailBtn:hover {
+    background-color: #365775;
+}
+
+.ploca-container {
+    width: 100%;
+    padding: 12px;
+    background-color: #f1f8f6;
+    border: 1px solid #dcece8;
+    border-radius: 14px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: white;
+    border: 1px solid #d8e5e1;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(36, 59, 83, 0.08);
+    touch-action: none;
+    cursor: crosshair;
+}
+
+.uputa {
+    margin-top: 18px;
+    color: #66817d;
+    font-size: 14px;
+    text-align: center;
+}
+
+footer {
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid #e2eeeb;
+    color: #82938f;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* PROZOR ZA E-MAIL */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    background-color: rgba(36, 59, 83, 0.55);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-sadrzaj {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.modal-sadrzaj h2 {
+    margin-top: 0;
+    color: #357d75;
+    text-align: center;
+}
+
+.modal-sadrzaj p {
+    margin-bottom: 20px;
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.modal-sadrzaj label {
+    display: block;
+    margin-bottom: 8px;
+    color: #344054;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.modal-sadrzaj input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbded9;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.modal-sadrzaj input:focus {
+    border-color: #4c9a91;
+    box-shadow: 0 0 0 3px rgba(76, 154, 145, 0.12);
+}
+
+.modal-dugmad {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+#sendEmailBtn {
+    background-color: #4c9a91;
+}
+
+#cancelEmailBtn {
+    background-color: #e8eeee;
+    color: #344054;
+}
+
+#cancelEmailBtn:hover {
+    background-color: #d5e2df;
+}

@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaktivni Whiteboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="whiteboard-container">
+
+        <header class="zaglavlje">
+            <span class="oznaka">STUDENT FUN ZONE</span>
+            <h1>✎ Interaktivni Whiteboard</h1>
+            <p>Oslobodite kreativnost i zabilježite svoje ideje!</p>
+        </header>
+
+        <div class="toolbar">
+
+            <div class="alat">
+                <label for="colorPicker">Boja:</label>
+                <input type="color" id="colorPicker" value="#000000">
+            </div>
+
+            <div class="alat">
+                <label for="brushSize">Veličina četkice:</label>
+                <input type="range" id="brushSize" min="1" max="20" value="3">
+            </div>
+
+            <button type="button" id="eraserBtn">Briši</button>
+            <button type="button" id="clearBtn">Čista ploča</button>
+            <button type="button" id="saveBtn">Snimi kao PNG</button>
+            <button type="button" id="pdfBtn">Snimi kao PDF</button>
+            <button type="button" id="emailBtn">Pošalji mailom</button>
+
+        </div>
+
+        <div class="ploca-container">
+            <canvas id="board" width="900" height="500"></canvas>
+        </div>
+
+        <p class="uputa">
+            Odaberite boju i veličinu četkice, a zatim počnite crtati!
+        </p>
+
+        <footer>
+            Web programiranje 2025 © Internacionalna poslovno-informaciona akademija Tuzla
+        </footer>
+
+    </div>
+
+    <div id="emailModal" class="modal">
+
+        <div class="modal-sadrzaj">
+
+            <h2>Pošalji crtež mailom</h2>
+
+            <p>Unesite e-mail adresu na koju želite poslati poruku.</p>
+
+            <label for="emailInput">E-mail adresa:</label>
+            <input
+                type="email"
+                id="emailInput"
+                placeholder="Primjer: ime@email.com"
+            >
+
+            <div class="modal-dugmad">
+                <button type="button" id="sendEmailBtn">Pošalji</button>
+                <button type="button" id="cancelEmailBtn">Poništi</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Biblioteka za izradu PDF dokumenta -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- JavaScript za Whiteboard -->
+    <script src="javascript.js"></script>
+
+</body>
+</html>
