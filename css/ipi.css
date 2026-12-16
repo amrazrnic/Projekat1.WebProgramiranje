@@ -1,0 +1,177 @@
+
+.ipi-stranica .glavno
+{
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    width: 94%;
+    margin: 30px auto;
+}
+
+.ipi-stranica .sadrzaj
+{
+    flex: 1;
+    min-width: 0;
+}
+
+.ipi-stranica .clanak,
+.ipi-stranica .programi,
+.ipi-stranica .prilike
+{
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: white;
+    border: 1px solid #dce4e9;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.ipi-stranica h2
+{
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #243b53;
+    font-size: 25px;
+}
+
+
+/* Uvodni tekst i slika */
+
+.ipi-stranica .uvod
+{
+    display: block;
+    overflow: auto;
+}
+
+.ipi-stranica .uvod img
+{
+    float: right;
+    width: 280px;
+    max-width: 35%;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 0 15px 25px;
+    border-radius: 10px;
+}
+
+.ipi-stranica .uvod-tekst
+{
+    display: block;
+}
+
+.ipi-stranica .uvod-tekst p
+{
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+
+.ipi-stranica .dodatne-informacije
+{
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.ipi-stranica .programi,
+.ipi-stranica .prilike
+{
+    margin-bottom: 25px;
+}
+
+/* Studijski programi */
+
+.ipi-stranica .opis-programa
+{
+    margin-bottom: 22px;
+    line-height: 1.7;
+    color: #526579;
+}
+
+.ipi-stranica .programi-kartice
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.ipi-stranica .program-kartica
+{
+    padding: 18px;
+    background-color: #f3f6f8;
+    border-left: 4px solid #4c9a91;
+    border-radius: 8px;
+}
+
+.ipi-stranica .program-kartica h3
+{
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #243b53;
+    font-size: 16px;
+}
+
+.ipi-stranica .program-kartica p
+{
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.ipi-stranica .program-kartica span
+{
+    display: inline-block;
+    margin-top: 8px;
+    color: #357d75;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* Praktično znanje */
+
+.ipi-stranica .prilike p
+{
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.ipi-stranica .prilike a
+{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 18px;
+    background-color: #357d75;
+    border-radius: 7px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ipi-stranica .prilike a:hover
+{
+    background-color: #243b53;
+}
+
+
+.ipi-stranica .desni
+{
+    width: 280px;
+    flex-shrink: 0;
+}
+
+
+.ipi-stranica .podnozje
+{
+    margin-top: 20px;
+    padding: 22px 15px;
+    background-color: #243b53;
+    color: white;
+    border-radius: 12px;
+    text-align: center;
+}

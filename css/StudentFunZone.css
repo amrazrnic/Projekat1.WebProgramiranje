@@ -1,0 +1,243 @@
+
+.studentfunzone-stranica .glavno
+{
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    width: 94%;
+    margin: 30px auto;
+}
+
+
+.studentfunzone-stranica .srednji
+{
+    flex: 1;
+    min-width: 0;
+}
+
+
+.studentfunzone-stranica .clanak
+{
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #dce4e9;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+
+.studentfunzone-stranica h2
+{
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    color: #243b53;
+    font-size: 25px;
+    border-bottom: 2px solid #dce8e6;
+}
+
+
+.studentfunzone-stranica .clanak p
+{
+    margin-bottom: 25px;
+    color: #526579;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+.studentfunzone-stranica .clanak h3
+{
+    margin-top: 25px;
+    margin-bottom: 18px;
+    color: #243b53;
+    font-size: 19px;
+}
+
+
+/* Lista igara */
+
+.studentfunzone-stranica .igre
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+
+/* Pojedinacna kartica */
+
+.studentfunzone-stranica .igra
+{
+    padding: 20px;
+    background-color: #f3f6f8;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #4c9a91;
+    border-radius: 9px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+
+/* Link unutar kartice */
+
+.studentfunzone-stranica .igra a
+{
+    display: block;
+    color: #243b53;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+.studentfunzone-stranica .igra:hover
+{
+    background-color: #e5f1ef;
+    border-left-color: #243b53;
+}
+
+.studentfunzone-stranica .igra a:hover
+{
+    color: #357d75;
+    text-decoration: none;
+}
+
+
+.studentfunzone-stranica .desni
+{
+    width: 280px;
+    flex-shrink: 0;
+}
+
+
+.studentfunzone-stranica #aktivnostFrame
+{
+    display: block;
+    width: 100%;
+    height: 1200px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    overflow: hidden;
+}
+
+
+.studentfunzone-stranica #prikazAktivnosti button
+{
+    padding: 12px 20px;
+    margin-bottom: 15px;
+    background-color: #243b53;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.studentfunzone-stranica #prikazAktivnosti button:hover
+{
+    background-color: #4c9a91;
+}
+
+
+.studentfunzone-stranica .podnozje
+{
+    margin-top: 20px;
+}
+
+.studentfunzone-stranica.aktivnost-otvorena .glavno
+{
+    width: 100%;
+}
+
+.studentfunzone-stranica.aktivnost-otvorena .srednji
+{
+    width: 100%;
+    flex: 1;
+}
+
+.studentfunzone-stranica.aktivnost-otvorena .desni
+{
+    display: none;
+}
+
+.studentfunzone-stranica.aktivnost-otvorena .clanak
+{
+    width: 100%;
+    padding: 20px;
+}
+/* Efekat prelaska mišem preko aktivnosti */
+.studentfunzone-stranica .igre .igra a {
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Efekat za cijeli okvir aktivnosti */
+.studentfunzone-stranica .igre .igra {
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+    border-radius: 12px;
+}
+
+/* BINGO - žuta */
+.studentfunzone-stranica .igre .igra:nth-child(1):hover {
+    background-color: #F5D76E;
+    box-shadow: 0 4px 12px rgba(245, 215, 110, 0.4);
+}
+
+/* KVIZ - ljubičasta */
+.studentfunzone-stranica .igre .igra:nth-child(2):hover {
+    background-color: #B9A4E8;
+    box-shadow: 0 4px 12px rgba(185, 164, 232, 0.4);
+}
+
+/* WHITEBOARD - tirkizno-zelena */
+.studentfunzone-stranica .igre .igra:nth-child(3):hover {
+    background-color: #4C9A91;
+    box-shadow: 0 4px 12px rgba(76, 154, 145, 0.4);
+}
+
+/* KANBAN - plava */
+.studentfunzone-stranica .igre .igra:nth-child(4):hover {
+    background-color: #4A78A8;
+    box-shadow: 0 4px 12px rgba(74, 120, 168, 0.4);
+}
+
+/* VISUALBOARD - roza */
+.studentfunzone-stranica .igre .igra:nth-child(5):hover {
+    background-color: #E8A6C1;
+    box-shadow: 0 4px 12px rgba(232, 166, 193, 0.4);
+}
+
+/* AKVARIJUM - svijetloplava */
+.studentfunzone-stranica .igre .igra:nth-child(6):hover {
+    background-color: #78C7E8;
+    box-shadow: 0 4px 12px rgba(120, 199, 232, 0.4);
+}
+
+/* Tekst unutar okvira */
+.studentfunzone-stranica .igre .igra a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    transition: color 0.3s ease;
+}
+
+.studentfunzone-stranica .igre .igra:hover a {
+    color: #243B53;
+}
+
+.studentfunzone-stranica .igre .igra:hover {
+    transform: translateY(-3px);
+}
+

@@ -1,0 +1,88 @@
+
+.tecajevi-stranica .glavno
+{
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    width: 94%;
+    margin: 30px auto;
+}
+
+/* Lijevi dio - popis kurseva */
+.tecajevi-stranica .srednji
+{
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #dce4e9;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.tecajevi-stranica h2
+{
+    margin-top: 0;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    color: #243b53;
+    font-size: 25px;
+    border-bottom: 2px solid #dce8e6;
+}
+
+.tecajevi-stranica .tecaj
+{
+    position: relative;
+    padding: 20px;
+    margin-bottom: 18px;
+    background-color: #f3f6f8;
+    border-left: 4px solid #4c9a91;
+    border-radius: 9px;
+}
+
+.tecajevi-stranica .tecaj h3
+{
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #243b53;
+    font-size: 18px;
+}
+
+.tecajevi-stranica .tecaj p
+{
+    margin-bottom: 0;
+    color: #526579;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.tecajevi-stranica .code
+{
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 5px 11px;
+    background-color: #e5f1ef;
+    color: #357d75;
+    border-radius: 5px;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: bold;
+}
+
+.tecajevi-stranica .tecaj:hover
+{
+    background-color: #edf4f3;
+    border-left-color: #243b53;
+}
+
+.tecajevi-stranica .desni
+{
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.tecajevi-stranica .podnozje
+{
+    margin-top: 20px;
+}

@@ -1,0 +1,380 @@
+
+html
+{
+    background-color: #edf2f5;
+}
+
+body.pocetna-stranica,
+body.ipi-stranica,
+body.tecajevi-stranica,
+body.raspored-stranica,
+body.prijava-stranica,
+body.kontakt-stranica,
+body.studentfunzone-stranica
+{
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 25px;
+    box-sizing: border-box;
+    font-family: NeoSans, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #344054;
+    background-color: #edf2f5;
+}
+
+
+/* Zaglavlje */
+
+.pocetna-stranica .zaglavlje,
+.ipi-stranica .zaglavlje,
+.tecajevi-stranica .zaglavlje,
+.raspored-stranica .zaglavlje,
+.prijava-stranica .zaglavlje,
+.kontakt-stranica .zaglavlje,
+.studentfunzone-stranica .zaglavlje
+{
+    position: relative;
+    z-index: 1000;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    border-radius: 14px 14px 0 0;
+    overflow: visible;
+    box-shadow: 0 3px 12px rgba(36, 59, 83, 0.06);
+}
+
+
+/* Logotip */
+
+.pocetna-stranica .zaglavlje img,
+.ipi-stranica .zaglavlje img,
+.tecajevi-stranica .zaglavlje img,
+.raspored-stranica .zaglavlje img,
+.prijava-stranica .zaglavlje img,
+.kontakt-stranica .zaglavlje img,
+.studentfunzone-stranica .zaglavlje img
+{
+    display: block;
+    width: 350px;
+    max-width: none;
+    height: auto;
+    margin: 20px 30px;
+}
+
+
+/* Tekst ispod logotipa */
+
+.pocetna-stranica .zaglavlje p,
+.ipi-stranica .zaglavlje p,
+.tecajevi-stranica .zaglavlje p,
+.raspored-stranica .zaglavlje p,
+.prijava-stranica .zaglavlje p,
+.kontakt-stranica .zaglavlje p,
+.studentfunzone-stranica .zaglavlje p
+{
+    background-color: #f3f6f8;
+    color: #526579;
+    font-size: 14px;
+    font-style: italic;
+    height: auto;
+    padding: 12px 30px;
+    margin: 0;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+/* Navigacija */
+
+.pocetna-stranica .navigacija,
+.ipi-stranica .navigacija,
+.tecajevi-stranica .navigacija,
+.raspored-stranica .navigacija,
+.prijava-stranica .navigacija,
+.kontakt-stranica .navigacija,
+.studentfunzone-stranica .navigacija
+{
+    position: relative;
+    z-index: 1001;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 18px 20px;
+    background-color: #243b53;
+    overflow: visible;
+}
+
+.pocetna-stranica .navigacija a,
+.ipi-stranica .navigacija a,
+.tecajevi-stranica .navigacija a,
+.raspored-stranica .navigacija a,
+.prijava-stranica .navigacija a,
+.kontakt-stranica .navigacija a,
+.studentfunzone-stranica .navigacija a
+{
+    display: inline-block;
+    width: auto;
+    padding: 13px 17px;
+    border: none;
+    border-radius: 7px;
+    color: white !important;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.pocetna-stranica .navigacija a:hover,
+.ipi-stranica .navigacija a:hover,
+.tecajevi-stranica .navigacija a:hover,
+.raspored-stranica .navigacija a:hover,
+.prijava-stranica .navigacija a:hover,
+.kontakt-stranica .navigacija a:hover,
+.studentfunzone-stranica .navigacija a:hover
+{
+    background-color: #365775;
+    color: white !important;
+    text-decoration: none;
+}
+
+.pocetna-stranica .navigacija a.selected,
+.ipi-stranica .navigacija a.selected,
+.tecajevi-stranica .navigacija a.selected,
+.raspored-stranica .navigacija a.selected,
+.prijava-stranica .navigacija a.selected,
+.kontakt-stranica .navigacija a.selected,
+.studentfunzone-stranica .navigacija a.selected
+{
+    background-color: #4c9a91;
+    color: white !important;
+}
+
+
+/* Padajuci meni */
+
+.navigacija .dropdown
+{
+    position: relative;
+    z-index: 1002;
+    display: inline-block;
+}
+
+.navigacija .dropdown-link
+{
+    display: block;
+    cursor: pointer;
+}
+
+.navigacija .dropdown-sadrzaj
+{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    padding: 5px 0;
+    background-color: #243b53;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1003;
+    overflow: hidden;
+}
+
+.navigacija .dropdown-sadrzaj a
+{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 16px;
+    color: white !important;
+    font-size: 13px;
+    text-decoration: none;
+    text-align: left;
+    border-radius: 0;
+    transition: background-color 0.3s ease;
+}
+
+.navigacija .dropdown-sadrzaj a:hover
+{
+    background-color: #4c9a91;
+    color: white !important;
+}
+
+.navigacija .dropdown:hover .dropdown-sadrzaj,
+.navigacija .dropdown:focus-within .dropdown-sadrzaj
+{
+    display: block;
+}
+
+
+/* Zajednicki linkovi */
+
+.pocetna-stranica a:not(.navigacija a),
+.ipi-stranica a:not(.navigacija a),
+.tecajevi-stranica a:not(.navigacija a),
+.raspored-stranica a:not(.navigacija a),
+.prijava-stranica a:not(.navigacija a),
+.kontakt-stranica a:not(.navigacija a),
+.studentfunzone-stranica a:not(.navigacija a)
+{
+    color: #357d75;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.pocetna-stranica a:not(.navigacija a):hover,
+.ipi-stranica a:not(.navigacija a):hover,
+.tecajevi-stranica a:not(.navigacija a):hover,
+.raspored-stranica a:not(.navigacija a):hover,
+.prijava-stranica a:not(.navigacija a):hover,
+.kontakt-stranica a:not(.navigacija a):hover,
+.studentfunzone-stranica a:not(.navigacija a):hover
+{
+    text-decoration: underline;
+}
+
+
+/* Kontakt */
+
+.pocetna-stranica .kontakt,
+.ipi-stranica .kontakt,
+.tecajevi-stranica .kontakt,
+.raspored-stranica .kontakt,
+.prijava-stranica .kontakt,
+.kontakt-stranica .kontakt,
+.studentfunzone-stranica .kontakt
+{
+    padding: 20px;
+    margin: 0 0 20px;
+    background-color: #f3f6f8;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.pocetna-stranica .kontakt h3,
+.ipi-stranica .kontakt h3,
+.tecajevi-stranica .kontakt h3,
+.raspored-stranica .kontakt h3,
+.prijava-stranica .kontakt h3,
+.kontakt-stranica .kontakt h3,
+.studentfunzone-stranica .kontakt h3
+{
+    margin: 0 0 18px;
+    padding: 0 0 12px;
+    color: #243b53;
+    font-size: 19px;
+    text-transform: none;
+    border-bottom: 2px solid #dce8e6;
+}
+
+.pocetna-stranica .kontakt p,
+.ipi-stranica .kontakt p,
+.tecajevi-stranica .kontakt p,
+.raspored-stranica .kontakt p,
+.prijava-stranica .kontakt p,
+.kontakt-stranica .kontakt p,
+.studentfunzone-stranica .kontakt p
+{
+    margin: 12px 0;
+    padding-left: 22px;
+    color: #526579;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.pocetna-stranica .kontakt strong,
+.ipi-stranica .kontakt strong,
+.tecajevi-stranica .kontakt strong,
+.raspored-stranica .kontakt strong,
+.prijava-stranica .kontakt strong,
+.kontakt-stranica .kontakt strong,
+.studentfunzone-stranica .kontakt strong
+{
+    color: #243b53;
+}
+
+
+/* Dugme novosti ipi akademije */
+
+.pocetna-stranica .rss,
+.ipi-stranica .rss,
+.tecajevi-stranica .rss,
+.raspored-stranica .rss,
+.prijava-stranica .rss,
+.kontakt-stranica .rss,
+.studentfunzone-stranica .rss
+{
+    display: inline-block;
+    margin-left: 5px;
+    padding: 10px 15px;
+    background-color: #e5f1ef;
+    color: #357d75;
+    border-radius: 7px;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.pocetna-stranica .rss:hover,
+.ipi-stranica .rss:hover,
+.tecajevi-stranica .rss:hover,
+.raspored-stranica .rss:hover,
+.prijava-stranica .rss:hover,
+.kontakt-stranica .rss:hover,
+.studentfunzone-stranica .rss:hover
+{
+    background-color: #d4e8e4;
+    color: #357d75;
+    text-decoration: none;
+}
+
+
+/* Podnozje */
+
+.pocetna-stranica .podnozje,
+.ipi-stranica .podnozje,
+.tecajevi-stranica .podnozje,
+.raspored-stranica .podnozje,
+.prijava-stranica .podnozje,
+.kontakt-stranica .podnozje,
+.studentfunzone-stranica .podnozje
+{
+    margin-top: 20px;
+    padding: 22px 15px;
+    background-color: #243b53;
+    color: white;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.pocetna-stranica .podnozje a,
+.ipi-stranica .podnozje a,
+.tecajevi-stranica .podnozje a,
+.raspored-stranica .podnozje a,
+.prijava-stranica .podnozje a,
+.kontakt-stranica .podnozje a,
+.studentfunzone-stranica .podnozje a
+{
+    display: inline-block;
+    margin: 5px 8px;
+    color: #e6eef5;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.pocetna-stranica .podnozje a:hover,
+.ipi-stranica .podnozje a:hover,
+.tecajevi-stranica .podnozje a:hover,
+.raspored-stranica .podnozje a:hover,
+.prijava-stranica .podnozje a:hover,
+.kontakt-stranica .podnozje a:hover,
+.studentfunzone-stranica .podnozje a:hover
+{
+    color: #8ed0c5;
+    text-decoration: underline;
+}

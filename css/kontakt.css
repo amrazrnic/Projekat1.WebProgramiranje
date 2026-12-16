@@ -1,0 +1,118 @@
+
+.kontakt-stranica .glavno
+{
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    width: 94%;
+    margin: 30px auto;
+}
+
+.kontakt-stranica .srednji
+{
+    flex: 1;
+    min-width: 0;
+}
+
+.kontakt-stranica .clanak
+{
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #dce4e9;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.kontakt-stranica h2
+{
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    color: #243b53;
+    font-size: 25px;
+    border-bottom: 2px solid #dce8e6;
+}
+
+.kontakt-stranica .clanak p
+{
+    margin-bottom: 25px;
+    color: #526579;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.kontakt-stranica form
+{
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+
+.kontakt-stranica form label
+{
+    margin-bottom: 7px;
+    color: #243b53;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.kontakt-stranica form input,
+.kontakt-stranica form textarea
+{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5df;
+    border-radius: 7px;
+    background-color: #f9fbfc;
+    color: #344054;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.kontakt-stranica form textarea
+{
+    min-height: 150px;
+    resize: vertical;
+}
+
+.kontakt-stranica form input:focus,
+.kontakt-stranica form textarea:focus
+{
+    outline: none;
+    border-color: #4c9a91;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(76, 154, 145, 0.12);
+}
+
+.kontakt-stranica form button
+{
+    width: 150px;
+    padding: 13px 18px;
+    margin-top: 5px;
+    background-color: #357d75;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.kontakt-stranica form button:hover
+{
+    background-color: #243b53;
+}
+
+.kontakt-stranica .desni
+{
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.kontakt-stranica .podnozje
+{
+    margin-top: 20px;
+}

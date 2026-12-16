@@ -1,0 +1,90 @@
+
+.raspored-stranica .glavno
+{
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    width: 94%;
+    margin: 30px auto;
+}
+
+.raspored-stranica .srednji
+{
+    flex: 1;
+    min-width: 0;
+}
+
+.raspored-stranica .clanak
+{
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #dce4e9;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.raspored-stranica h2
+{
+    margin-top: 0;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    color: #243b53;
+    font-size: 25px;
+    border-bottom: 2px solid #dce8e6;
+}
+
+.raspored-stranica .tabela-rasporeda
+{
+    width: 100%;
+    overflow-x: auto;
+}
+
+.raspored-stranica table
+{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 13px;
+}
+
+/* Zaglavlje tabele */
+.raspored-stranica th
+{
+    padding: 15px 12px;
+    background-color: #243b53;
+    color: white;
+    text-align: left;
+    font-size: 13px;
+    border: 1px solid #243b53;
+}
+
+/* celije tabele */
+.raspored-stranica td
+{
+    padding: 14px 12px;
+    color: #526579;
+    border: 1px solid #dce4e9;
+    line-height: 1.5;
+}
+
+/* Naizmjenice boje redova */
+.raspored-stranica tr:nth-child(even)
+{
+    background-color: #f3f6f8;
+}
+
+.raspored-stranica tr:hover
+{
+    background-color: #e5f1ef;
+}
+
+.raspored-stranica .desni
+{
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.raspored-stranica .podnozje
+{
+    margin-top: 20px;
+}
