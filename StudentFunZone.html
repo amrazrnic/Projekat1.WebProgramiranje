@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Fun Zone - IPI akademija</title>
+	
+	<link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <link rel="stylesheet" type="text/css" href="css/zajednicki.css">
+    <link rel="stylesheet" type="text/css" href="css/StudentFunZone.css">
+
+    <script src="js/StudentFunZone.js" defer></script>
+</head>
+
+<body class="studentfunzone-stranica">
+
+    <header class="zaglavlje">
+
+        <img src="slike/logo-ipi.png" alt="IPI akademija">
+
+        <p>
+            IPI akademija više od pet godina održava stručne kurseve
+            iz područja informacijskih i komunikacijskih tehnologija (ICT).
+        </p>
+
+        
+<nav class="navigacija">
+
+    <a href="index.html">Početna</a>
+    <a href="ipi.html">O IPI-ju</a>
+    <a href="tecajevi.html">Kursevi</a>
+    <a href="raspored.html">Raspored</a>
+    <a href="prijava.html">Prijava</a>
+    <a href="kontakt.html">Kontakt</a>
+
+    <div class="dropdown">
+
+        <a href="StudentFunZone.html" class="dropdown-link selected">
+            Student Fun Zone ▾
+        </a>
+
+        <div class="dropdown-sadrzaj">
+
+            <a href="StudentFunZone.html?aktivnost=bingo">Bingo</a>
+            <a href="StudentFunZone.html?aktivnost=kviz">Kviz</a>
+            <a href="StudentFunZone.html?aktivnost=whiteboard">Whiteboard</a>
+            <a href="StudentFunZone.html?aktivnost=kanban">Kanban</a>
+            <a href="StudentFunZone.html?aktivnost=visualboard">Visualboard</a>
+            <a href="StudentFunZone.html?aktivnost=akvarijum">Akvarijum</a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+    </header>
+
+    <div class="glavno">
+
+        <main class="srednji">
+
+            <div class="clanak">
+
+
+                <div id="aktivnostiMeni">
+
+                    <h2>Student Fun Zone</h2>
+
+                    <p>
+                        Dobro došli u Student Fun Zone! Ovdje možete pronaći
+                        zanimljive igre i zabavne aktivnosti za studente.
+                        Odaberite jednu od ponuđenih aktivnosti i zabavite se!
+                    </p>
+
+                    <h3>Odaberite jednu igru:</h3>
+
+                    <ul class="igre">
+
+                        <li class="igra">
+                            <a href="Bingo/bingo.html"
+                               onclick="otvoriAktivnost(event, this.href)">
+                                Bingo
+                            </a>
+                        </li>
+
+                        <li class="igra">
+                            <a href="kviz/quiz.html"
+                               onclick="otvoriAktivnost(event, this.href)">
+                                Kviz
+                            </a>
+                        </li>
+
+                        <li class="igra">
+                            <a href="Whiteboard/whiteboard.html"
+                               onclick="otvoriAktivnost(event, this.href)">
+                                Interaktivni Whiteboard
+                            </a>
+                        </li>
+
+                        <li class="igra">
+                            <a href="Kanban/Kanban.html"
+                               onclick="otvoriAktivnost(event, this.href)">
+                                Kanban
+                            </a>
+                        </li>
+
+                        <li class="igra">
+                            <a href="VisualBoard/Visualboard.html"
+                               onclick="otvoriAktivnost(event, this.href)">
+                                Visualboard
+                            </a>
+                        </li>
+						<li class="igra">
+    <a href="Akvarijum/akvarijum.html"
+       onclick="otvoriAktivnost(event, this.href)">
+        Akvarijum
+    </a>
+</li>
+
+                    </ul>
+
+                </div>
+
+                <div id="prikazAktivnosti" style="display: none;">
+
+                    <button type="button" onclick="povratakNaAktivnosti()">
+                        Nazad na Student Fun Zone
+                    </button>
+
+                    <iframe
+                        id="aktivnostFrame"
+                        title="Student Fun Zone aktivnosti">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </main>
+
+        <aside class="desni">
+
+            <div class="kontakt">
+
+                <h3>Kontakt</h3>
+
+                <p>
+                    <strong>telefon:</strong> +387 35 258 454
+                </p>
+
+                <p>
+                    <strong>e-mail:</strong>
+                    <a href="mailto:info@ipi-akademija.ba">
+                        info@ipi-akademija.ba
+                    </a>
+                </p>
+
+                <p>
+                    <strong>radno vrijeme:</strong>
+                    radnim danom od 8:00 do 16:00
+                </p>
+
+            </div>
+
+            <a class="rss" href="https://ipi-akademija.ba/novosti" target="_blank">
+                Novosti IPI akademije
+            </a>
+
+        </aside>
+
+    </div>
+
+    <footer class="podnozje">
+
+        <a href="#">IPI</a>
+        <a href="#">ECDL ispitni centar</a>
+        <a href="#">EUCIP ispitni centar</a>
+        <a href="#">Linux akademija</a>
+        <a href="#">Microsoftova IT akademija</a>
+        <a href="#">Ciscova akademija</a>
+        <a href="#">SAS kursevi</a>
+
+    </footer>
+
+</body>
+</html>
