@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>My Vision Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <span class="page-label">STUDENT FUN ZONE</span>
+        <h1>My Vision Board</h1>
+        <p>Kreiraj svoju ploču snova, ciljeva i inspiracije!</p>
+    </header>
+
+    <!-- Alatna traka -->
+    <div class="toolbar">
+
+        <button id="addNoteBtn">+ Bilješka</button>
+        <button id="addGoalBtn">+ Moj cilj</button>
+        <button id="addImageBtn">+ Slika</button>
+        <button id="addQuoteBtn">+ Citat</button>
+        <button id="addStickerBtn">+ Ukras</button>
+
+        <button id="saveBtn">Sačuvaj</button>
+        <button id="pdfBtn">Snimi kao PDF</button>
+        <button id="emailBtn">Pošalji mailom</button>
+        <button id="clearBtn">Očisti ploču</button>
+
+    </div>
+
+    <!-- Glavna ploča -->
+    <main id="board"></main>
+
+    <footer>
+        <p>Web programiranje © Internacionalna poslovno-informaciona akademija Tuzla</p>
+    </footer>
+
+    <!-- Popup za slanje e-maila -->
+    <div id="emailModal" class="modal">
+
+        <div class="modal-content">
+            <h2>Pošalji svoj Vision Board</h2>
+
+            <p>Unesi e-mail adresu na koju želiš poslati svoju ploču.</p>
+
+            <input
+                type="email"
+                id="emailInput"
+                placeholder="Unesi e-mail adresu"
+            >
+
+            <div class="modal-buttons">
+                <button id="sendEmailBtn">Pošalji</button>
+                <button id="cancelEmailBtn">Poništi</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Biblioteka za izradu PDF dokumenta -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="javascript.js"></script>
+
+</body>
+</html>

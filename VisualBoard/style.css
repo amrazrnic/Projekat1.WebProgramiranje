@@ -1,0 +1,402 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 15px;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #f8f3ed;
+    color: #493b45;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.page-header {
+    text-align: center;
+    margin: 10px 0 15px;
+}
+
+.page-label {
+    display: inline-block;
+    background: #4c9a91;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+h1 {
+    color: #493b45;
+    font-size: 32px;
+    margin: 12px 0 5px;
+}
+
+.page-header p {
+    color: #806d79;
+    font-size: 15px;
+    margin: 0;
+}
+
+
+.toolbar {
+    background: white;
+    padding: 12px 15px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(73, 59, 69, 0.12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 10px 0 18px;
+    position: relative;
+    z-index: 2;
+}
+
+
+button {
+    background: #4c9a91;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #357d75;
+    transform: translateY(-2px);
+}
+
+#addGoalBtn {
+    background: #d87991;
+}
+
+#addGoalBtn:hover {
+    background: #bd5d78;
+}
+
+#addImageBtn {
+    background: #e5a64c;
+}
+
+#addImageBtn:hover {
+    background: #c98a35;
+}
+
+#addQuoteBtn {
+    background: #9276b5;
+}
+
+#addQuoteBtn:hover {
+    background: #755894;
+}
+
+#addStickerBtn {
+    background: #e6b94f;
+    color: #493b45;
+}
+
+#addStickerBtn:hover {
+    background: #d5a535;
+}
+
+#saveBtn {
+    background: #6388a8;
+}
+
+#saveBtn:hover {
+    background: #496d8d;
+}
+
+#pdfBtn {
+    background: #806c9e;
+}
+
+#pdfBtn:hover {
+    background: #665181;
+}
+
+#emailBtn {
+    background: #d87991;
+}
+
+#emailBtn:hover {
+    background: #bd5d78;
+}
+
+#clearBtn {
+    background: #9b6262;
+}
+
+#clearBtn:hover {
+    background: #804949;
+}
+
+
+#board {
+    position: relative;
+    width: 95%;
+    max-width: 1200px;
+    min-height: 650px;
+    background-color: #eadfd9;
+    background-image: url("pluto.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 14px;
+    box-shadow:
+        inset 0 4px 15px rgba(0, 0, 0, 0.25),
+        0 5px 15px rgba(73, 59, 69, 0.15);
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+
+.note,
+.goal,
+.quote,
+.pinned-img,
+.sticker {
+    position: absolute;
+    padding: 12px;
+    border-radius: 9px;
+    cursor: grab;
+    user-select: text;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.22);
+    transition: box-shadow 0.2s;
+}
+
+.note:active,
+.goal:active,
+.quote:active,
+.pinned-img:active,
+.sticker:active {
+    cursor: grabbing;
+}
+
+.note:hover,
+.goal:hover,
+.quote:hover,
+.pinned-img:hover,
+.sticker:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+
+.note.color1 {
+    background: #fff2a8;
+}
+
+.note.color2 {
+    background: #ffc4ce;
+}
+
+.note.color3 {
+    background: #c6eee3;
+}
+
+.note.color4 {
+    background: #f9d5ad;
+}
+
+.note.color5 {
+    background: #e5c9e8;
+}
+
+.note.color6 {
+    background: #c9def5;
+}
+
+.note[contenteditable="true"] {
+    outline: none;
+    min-width: 120px;
+    min-height: 80px;
+    max-width: 190px;
+    font-size: 14px;
+    color: #493b45;
+    white-space: pre-wrap;
+    cursor: text;
+}
+
+
+.goal {
+    background: #f7d6df;
+    border-left: 5px solid #d87991;
+    width: 190px;
+    min-height: 90px;
+    color: #573c49;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: pre-wrap;
+    padding: 15px;
+}
+
+.goal[contenteditable="true"] {
+    outline: none;
+    cursor: text;
+}
+
+
+.quote {
+    font-family: Georgia, serif;
+    color: #493b45;
+    background: #f4e9fa;
+    font-style: italic;
+    text-align: center;
+    width: 210px;
+    min-height: 70px;
+    font-size: 14px;
+    white-space: pre-wrap;
+}
+
+.quote[contenteditable="true"] {
+    outline: none;
+    cursor: text;
+}
+
+
+.pinned-img {
+    padding: 7px;
+    background: white;
+}
+
+.pinned-img img {
+    display: block;
+    width: 140px;
+    height: 115px;
+    object-fit: cover;
+    border-radius: 6px;
+    pointer-events: none;
+}
+
+
+.sticker {
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    padding: 5px;
+    font-size: 35px;
+    cursor: grab;
+}
+
+.sticker:hover {
+    box-shadow: none;
+    transform: scale(1.15);
+}
+
+
+.delete-btn {
+    position: absolute;
+    top: 2px;
+    right: 5px;
+    background: white;
+    color: #c54d63;
+    border: none;
+    border-radius: 50%;
+    width: 23px;
+    height: 23px;
+    padding: 0;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    opacity: 0;
+    z-index: 1000;
+    transition: 0.2s;
+}
+
+.note:hover .delete-btn,
+.goal:hover .delete-btn,
+.pinned-img:hover .delete-btn,
+.quote:hover .delete-btn,
+.sticker:hover .delete-btn {
+    opacity: 1;
+}
+
+.delete-btn:hover {
+    background: #c54d63;
+    color: white;
+    transform: scale(1.1);
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(45, 35, 45, 0.55);
+}
+
+.modal-content {
+    background: white;
+    width: 350px;
+    max-width: 90%;
+    margin: 15% auto;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+.modal-content h2 {
+    color: #493b45;
+    font-size: 21px;
+    margin-top: 0;
+}
+
+.modal-content p {
+    color: #806d79;
+    font-size: 14px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d9cbd4;
+    border-radius: 8px;
+    margin: 12px 0;
+    font-size: 14px;
+    outline: none;
+}
+
+.modal-content input:focus {
+    border-color: #4c9a91;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#cancelEmailBtn {
+    background: #9b858e;
+}
+
+#cancelEmailBtn:hover {
+    background: #806b74;
+}
+
+
+footer {
+    font-size: 12px;
+    color: #806d79;
+    text-align: center;
+    margin: 5px 0;
+}
